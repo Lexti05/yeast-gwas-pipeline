@@ -1,0 +1,27 @@
+import os
+import pandas as pd
+
+configfile: "config/config.yaml"
+
+if os.path.exists("config/samples.tsv") and os.path.getsize("config/samples.tsv") > 0:
+    samples_df = pd.read_csv("config/samples.tsv", sep="\t")
+    SAMPLES = samples_df["sample_id"].tolist()
+    SAMPLE_MAP = samples_df.set_index("sample_id").to_dict(orient="index")
+else:
+    SAMPLES = []
+    SAMPLE_MAP = {}
+
+include: "rules/day1_data_qc.smk"
+include: "rules/day1_align.smk"
+
+rule all:
+    input:
+        "config/sample_id_mapping.tsv",
+        "config/samples.tsv",
+        "data/ref/reference.fasta.fai",
+        "data/ref/annotation.gff3",
+        expand("results/qc/{sample}_fastp.html", sample=SAMPLES),
+        expand("results/bam/{sample}.bam", sample=SAMPLES),
+        expand("results/bam/{sample}.bam.bai", sample=SAMPLES),
+        expand("results/bam/{sample}.flagstat.txt", sample=SAMPLES),
+        expand("results/bam/{sample}.coverage.tsv", sample=SAMPLES)

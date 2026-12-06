@@ -1,0 +1,12 @@
+# Ignorar archivos genómicos pesados y temporales
+data/raw/
+data/ref/
+data/phenotypes/
+data/published/
+results/trimmed/
+results/align/
+results/bam/*.bam
+results/bam/*.bai
+.snakemake/
+*.vcf.gz
+*.vcf.gz.tbi

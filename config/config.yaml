@@ -1,0 +1,18 @@
+# Configuración general del pipeline - Proyecto 1002 Yeast Genomes
+num_samples: 2          # Primero 2 para prueba; luego cambiar a 10
+threads: 4              # Núcleos a usar por regla
+
+# URLs oficiales
+ena_project: "ERP014555"
+ref_fasta_url: "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.fna.gz"
+ref_gff_url: "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz"
+pheno_url: "http://1002genomes.u-strasbg.fr/files/phenoMatrix_35ConditionsNormalizedByYPD.tab.gz"
+
+# Fenotipo cuantitativo seleccionado (de los 35 disponibles en phenoMatrix)
+# Ejemplo: YPDCUSO410MM (estrés químico por sulfato de cobre) o YPD40C (estrés térmico)
+phenotype_column: "YPDCUSO410MM"
+
+# Parámetros de control de calidad (fastp)
+fastp:
+  qualified_quality_phred: 20
+  length_required: 50

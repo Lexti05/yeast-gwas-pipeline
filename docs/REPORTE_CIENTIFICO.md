@@ -56,6 +56,9 @@ Desarrollar, validar y documentar un pipeline bioinformático modular, automatiz
 * **Día 1 (`docs/dag_day1.svg` — 6 módulos):** Paralelización por muestra (`{sample}`) para descarga, `fastp`, `bwa mem` y `samtools`.
 * **Día 2 (`docs/dag_day2.svg` — 9 módulos):** Agregación (*fan-in*) de los 10 archivos `.bam` hacia `joint_variant_calling`, filtrado, anotación funcional y gráficos resumen (`variant_filtering_plot.png`, `functional_consequences_plot.png`).
 * **Día 3 (`docs/dag_day3.svg` — 15 módulos):** Ramas paralelas por cohorte (`population` y `exploratory`) con puntos de control de integridad (`match_samples`) previos al GWAS y reportes gráficos automatizados.
+* ![DAG Día 1](dag_day1.svg)
+![DAG Día 2](dag_day2.svg)
+![DAG Día 3](dag_day3.svg)
 
 ---
 
@@ -100,6 +103,13 @@ Se evaluaron **`102,516` SNPs** ajustados por 3 PCs (umbral Bonferroni `4.877e-7
 | NC_001148.4:818228:G:A | LOA1 (YPR139C) | upstream_gene_variant | MODIFIER | 0.124965 | 1.549540e-13 | True |
 | NC_001143.9:584994:G:A | VPS501 (YKR078W) | missense_variant | MODERATE | -0.210908 | 3.403970e-13 | True |
 | NC_001147.6:354233:A:G | YNCO0013C | upstream_gene_variant | MODIFIER | 0.179340 | 5.145010e-13 | True |
+
+![Filtrado de variantes](../results/variants/variant_filtering_plot.png)
+![Consecuencias funcionales](../results/variants/functional_consequences_plot.png)
+![PCA poblacional](../results/gwas/population/pca_plot.png)
+![Manhattan plot](../results/gwas/population/manhattan_plot.png)
+![QQ plot](../results/gwas/population/qq_plot.png)
+![Genotipo vs Fenotipo](../results/gwas/population/top_variant_boxplot.png)
 
 ---
 

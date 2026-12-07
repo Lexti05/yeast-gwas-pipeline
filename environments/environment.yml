@@ -1,0 +1,18 @@
+name: yeast_gwas
+channels:
+  - conda-forge
+dependencies:
+  - fastp
+  - bwa
+  - snakemake
+  - matplotlib
+  - snpeff
+  - pandas
+  - graphviz
+  - wget
+  - bcftools
+  - samtools
+  - plink2
+  - sra-tools
+  - seaborn
+prefix: /home/sauul/miniforge3/envs/yeast_gwas

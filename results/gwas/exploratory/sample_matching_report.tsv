@@ -1,0 +1,9 @@
+Metric	Value
+Dataset	exploratory
+S_genotypes (post-QC .fam)	10
+S_phenotypes (valid non-NA)	971
+S_covariates (.eigenvec)	10
+S_GWAS (final intersection)	10
+Excluded samples	0
+PC covariates included	2
+Validation status	PASSED

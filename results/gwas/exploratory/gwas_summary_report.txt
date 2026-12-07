@@ -1,0 +1,18 @@
+=== RESUMEN GWAS (EXPLORATORY) ===
+SNPs evaluados (M): 198335
+Umbral Bonferroni (0.05 / M): 2.520987e-07 (-log10 p = 6.598)
+Factor de inflación genómica (lambda_GC): 0.4622
+Resultado de significancia: Ninguna variante superó el umbral estricto de Bonferroni (p <= 2.521e-07); las variantes reportadas se clasifican como variantes priorizadas o exploratorias.
+
+Top 10 variantes priorizadas:
+                SNP_ID        SGD_Gene           Consequence   Impact     BETA        P  SIGNIFICANT_BONF
+NC_001147.6:697884:G:C           THI72 upstream_gene_variant MODIFIER 0.495786 0.000256             False
+NC_001134.8:382471:G:T HSP26 (YBR072W)      missense_variant MODERATE 0.507107 0.000267             False
+NC_001143.9:525313:C:A SHB17 (YKR043C) upstream_gene_variant MODIFIER 1.014210 0.000267             False
+NC_001141.2:163075:A:G SEC24 (YIL109C) upstream_gene_variant MODIFIER 0.507107 0.000267             False
+NC_001137.3:456087:A:G  RTR1 (YER139C) upstream_gene_variant MODIFIER 0.507107 0.000267             False
+ NC_001147.6:29891:G:C  HPF1 (YOL155C)      missense_variant MODERATE 1.014210 0.000267             False
+NC_001144.5:893202:G:A  SWC7 (YLR385C)    synonymous_variant      LOW 0.507107 0.000267             False
+ NC_001147.6:75860:A:G  ALR1 (YOL130W)    synonymous_variant      LOW 0.507107 0.000267             False
+ NC_001142.9:41803:A:G  LAA1 (YJL207C)    synonymous_variant      LOW 1.014210 0.000267             False
+NC_001139.9:469734:A:T  PDR1 (YGL013C)    synonymous_variant      LOW 0.507107 0.000267             False

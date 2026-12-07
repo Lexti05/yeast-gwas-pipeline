@@ -1,3 +1,11 @@
 sample_id	run_accession	fastq_1	fastq_2	url_1	url_2
 CRL	ERR1308952	data/raw/CRL_1.fastq.gz	data/raw/CRL_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308952/ERR1308952_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308952/ERR1308952_2.fastq.gz
 BVH	ERR1309123	data/raw/BVH_1.fastq.gz	data/raw/BVH_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1309123/ERR1309123_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1309123/ERR1309123_2.fastq.gz
+CAS	ERR1308926	data/raw/CAS_1.fastq.gz	data/raw/CAS_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/006/ERR1308926/ERR1308926_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/006/ERR1308926/ERR1308926_2.fastq.gz
+BTD	ERR1308763	data/raw/BTD_1.fastq.gz	data/raw/BTD_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1308763/ERR1308763_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1308763/ERR1308763_2.fastq.gz
+CMP	ERR1309443	data/raw/CMP_1.fastq.gz	data/raw/CMP_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1309443/ERR1309443_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/003/ERR1309443/ERR1309443_2.fastq.gz
+BPG	ERR1308932	data/raw/BPG_1.fastq.gz	data/raw/BPG_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308932/ERR1308932_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/002/ERR1308932/ERR1308932_2.fastq.gz
+CMT	ERR1309134	data/raw/CMT_1.fastq.gz	data/raw/CMT_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/004/ERR1309134/ERR1309134_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/004/ERR1309134/ERR1309134_2.fastq.gz
+AQM	ERR1308875	data/raw/AQM_1.fastq.gz	data/raw/AQM_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/005/ERR1308875/ERR1308875_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/005/ERR1308875/ERR1308875_2.fastq.gz
+CMM	ERR1308706	data/raw/CMM_1.fastq.gz	data/raw/CMM_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/006/ERR1308706/ERR1308706_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/006/ERR1308706/ERR1308706_2.fastq.gz
+CMC	ERR1309021	data/raw/CMC_1.fastq.gz	data/raw/CMC_2.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1309021/ERR1309021_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR130/001/ERR1309021/ERR1309021_2.fastq.gz

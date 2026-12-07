@@ -1,0 +1,9 @@
+Metric	Value
+Dataset	population
+S_genotypes (post-QC .fam)	971
+S_phenotypes (valid non-NA)	971
+S_covariates (.eigenvec)	971
+S_GWAS (final intersection)	971
+Excluded samples	0
+PC covariates included	3
+Validation status	PASSED

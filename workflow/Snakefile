@@ -11,11 +11,16 @@ else:
     SAMPLES = []
     SAMPLE_MAP = {}
 
+DATASETS = ["population", "exploratory"]
+
 include: "rules/day1_data_qc.smk"
 include: "rules/day1_align.smk"
+include: "rules/day2_variants.smk"
+include: "rules/day3_gwas.smk"
 
 rule all:
     input:
+        # Día 1
         "config/sample_id_mapping.tsv",
         "config/samples.tsv",
         "data/ref/reference.fasta.fai",
@@ -24,4 +29,22 @@ rule all:
         expand("results/bam/{sample}.bam", sample=SAMPLES),
         expand("results/bam/{sample}.bam.bai", sample=SAMPLES),
         expand("results/bam/{sample}.flagstat.txt", sample=SAMPLES),
-        expand("results/bam/{sample}.coverage.tsv", sample=SAMPLES)
+        expand("results/bam/{sample}.coverage.tsv", sample=SAMPLES),
+        # Día 2
+        "results/variants/variants.raw.vcf.gz",
+        "results/variants/variants.filtered.vcf.gz",
+        "results/variants/filtering_statistics.tsv",
+        "results/variants/variants.annotated.vcf.gz",
+        "results/variants/annotation_summary.html",
+        "results/variants/variant_annotations.tsv",
+        "results/variants/variant_filtering_plot.png",
+        "results/variants/functional_consequences_plot.png",
+        # Día 3 (Experimento B: GWAS poblacional + Experimento A: GWAS exploratorio)
+        expand("results/gwas/{dataset}/sample_matching_report.tsv", dataset=DATASETS),
+        expand("results/gwas/{dataset}/gwas_results.tsv", dataset=DATASETS),
+        expand("results/gwas/{dataset}/top10_variants_annotated.tsv", dataset=DATASETS),
+        expand("results/gwas/{dataset}/manhattan_plot.png", dataset=DATASETS),
+        expand("results/gwas/{dataset}/qq_plot.png", dataset=DATASETS),
+        expand("results/gwas/{dataset}/pca_plot.png", dataset=DATASETS),
+        expand("results/gwas/{dataset}/top_variant_boxplot.png", dataset=DATASETS),
+        expand("results/gwas/{dataset}/gwas_summary_report.txt", dataset=DATASETS)

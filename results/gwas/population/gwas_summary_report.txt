@@ -1,0 +1,18 @@
+=== RESUMEN GWAS (POPULATION) ===
+SNPs evaluados (M): 102516
+Umbral Bonferroni (0.05 / M): 4.877287e-07 (-log10 p = 6.312)
+Factor de inflación genómica (lambda_GC): 2.9586
+Resultado de significancia: Se identificaron 486 variantes estadísticamente significativas tras Bonferroni (p <= 4.877e-07).
+
+Top 10 variantes priorizadas:
+                SNP_ID         SGD_Gene           Consequence   Impact      BETA            P  SIGNIFICANT_BONF
+NC_001145.3:915009:T:A   ADH6 (YMR318C) upstream_gene_variant MODIFIER -0.168342 1.297860e-17              True
+NC_001146.8:179537:C:G  MPA43 (YNL249C)      missense_variant MODERATE -0.199586 2.850100e-16              True
+ NC_001138.5:76160:G:A  RIM15 (YFL033C) upstream_gene_variant MODIFIER -0.218822 7.887650e-15              True
+ NC_001142.9:66411:A:G  UBP12 (YJL197W)    synonymous_variant      LOW  0.188650 2.788050e-14              True
+NC_001146.8:300017:T:C   RHO5 (YNL180C)    synonymous_variant      LOW  0.195809 3.735650e-14              True
+NC_001145.3:915455:T:G   ADH6 (YMR318C) upstream_gene_variant MODIFIER -0.151291 7.210140e-14              True
+NC_001147.6:352665:A:G   AUS1 (YOR011W)      missense_variant MODERATE  0.179521 1.384170e-13              True
+NC_001148.4:818228:G:A   LOA1 (YPR139C) upstream_gene_variant MODIFIER  0.124965 1.549540e-13              True
+NC_001143.9:584994:G:A VPS501 (YKR078W)      missense_variant MODERATE -0.210908 3.403970e-13              True
+NC_001147.6:354233:A:G        YNCO0013C upstream_gene_variant MODIFIER  0.179340 5.145010e-13              True

@@ -3,6 +3,7 @@
 **Autor:** Saúl Alejandro Tinoco Ramos
 
 **Programa:** Ingeniería en Informática — Programación Bioinformatica - Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI), Universidad de Guadalajara  
+
 **Fecha:** Diciembre de 2026  
 
 ---
